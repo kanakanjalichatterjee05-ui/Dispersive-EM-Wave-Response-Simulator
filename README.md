@@ -27,6 +27,11 @@ Kanakanjali Chatterjee – "GitHub Profile" (https://github.com/kanakanjalichatt
 Joshita Saha – "GitHub Profile" (https://github.com/JoshitaSaha)
 Iris Pradhan – "GitHub Profile" (https://github.com/IrisPradhan)
 
+
+
+
+
+
 Phase 2: History-Dependent Electromagnetic Wave Response
 
 Title: History-Dependent Electromagnetic Wave Response: A Python-Based Memory and Recovery Simulator
